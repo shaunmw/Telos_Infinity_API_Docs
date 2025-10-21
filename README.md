@@ -143,7 +143,7 @@ Upon connection you will receive a simple response outing the Intercom Type, Pan
 
     {"fpinit":{"type":1,"panels":[],"keyCount":16,"hasReply":1}}
 
-To get the information you need you can subscribe to individual functions:
+To get the information you need you can subscribe to individual tree elements:
 	
 	   {"prop":"/mem/fp/micMute"}
 	   {"prop":"/mem/fp/spkMute"}
